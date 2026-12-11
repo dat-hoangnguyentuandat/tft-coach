@@ -1,0 +1,43 @@
+[package]
+name = "tft-synapse"
+version = "0.1.0"
+edition = "2021"
+description = "Model-agnostic TFT Harness Framework combining multi-source meta store, deterministic rule engine, pluggable LLM/VLM adapters, prompt dialects, and post-generation rule guard"
+license = "Apache-2.0"
+
+[lib]
+name = "tft_synapse"
+path = "lib.rs"
+
+[[bin]]
+name = "tft-harness"
+path = "main.rs"
+
+[dependencies]
+anyhow = "1"
+base64 = "0.23.1"
+chrono = { version = "0.4", features = ["serde"] }
+jpeg-encoder = "0.6"
+json5 = "0.4"
+log = "0.4"
+regex = "1"
+reqwest = { version = "0.12", features = ["json", "rustls-tls", "gzip"], default-features = false }
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "io-util", "sync", "time"] }
+toml = "0.9"
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.dev]
+debug = 0
+
+[profile.test]
+debug = 0
+
+[profile.release]
+strip = true
+lto = "thin"
+
