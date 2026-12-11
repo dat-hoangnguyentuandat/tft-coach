@@ -1,0 +1,34 @@
+# ---- Rust / Cargo ----
+/target/
+**/*.rs.bk
+*.pdb
+
+# ---- Runtime data (db, log, ảnh chụp màn hình, macro ClickBotz) ----
+# Chỉ giữ lại file dữ liệu đầu vào mà code cần đọc
+/data/*
+!/data/item_icon_sigs.json
+
+# ---- Secrets ----
+# API key đọc từ biến môi trường (api_key_env), không ghi thẳng vào config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+config/*.local.toml
+
+# ---- Logs / dump tạm ----
+*.log
+*.tmp
+*.dmp
+
+# ---- Editor / IDE ----
+.vscode/
+.idea/
+*.swp
+*~
+
+# ---- OS ----
+Thumbs.db
+desktop.ini
+.DS_Store
