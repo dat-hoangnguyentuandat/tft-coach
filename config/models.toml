@@ -1,0 +1,315 @@
+active_reasoning_profile = "custom-provider"
+active_perception_profile = "local-win-ocr"
+fallback_reasoning_profiles = [
+    "cloud-openrouter-auto",
+    "deterministic-rule-only",
+]
+default_coaching_language = "vi"
+allow_fallback = true
+top_k_comps = 3
+lock_comp_from_stage = "3-2"
+gateway_bind = "127.0.0.1:8787"
+database_path = "data/tft-synapse.db"
+clickbotz_config_path = "config/clickbotz.toml"
+
+[perception_profiles.custom-provider]
+provider = "openai_compatible"
+base_url = "https://unqwen.qzz.io/v1"
+model = "qwen3.8-27b"
+api_key_env = "CUSTOM_PROVIDER_API_KEY"
+timeout_secs = 30
+
+[perception_profiles.local-win-ocr]
+provider = "local_ocr"
+base_url = ""
+model = "win11-ocr-icon-cv"
+timeout_secs = 10
+
+[perception_profiles.vlm-anthropic-sonnet]
+provider = "anthropic"
+base_url = "https://api.anthropic.com/v1"
+model = "claude-sonnet-4-20250514"
+api_key_env = "ANTHROPIC_API_KEY"
+timeout_secs = 30
+
+[perception_profiles.vlm-gemini-flash]
+provider = "gemini"
+base_url = "https://generativelanguage.googleapis.com/v1beta"
+model = "gemini-2.5-flash"
+api_key_env = "GEMINI_API_KEY"
+timeout_secs = 25
+
+[perception_profiles.vlm-gemini-flash-lite]
+provider = "gemini"
+base_url = "https://generativelanguage.googleapis.com/v1beta"
+model = "gemini-3.1-flash-lite"
+api_key_env = "GEMINI_API_KEY"
+timeout_secs = 25
+
+[perception_profiles.vlm-ollama-local]
+provider = "ollama"
+base_url = "http://127.0.0.1:11434"
+model = "qwen2.5vl:3b"
+timeout_secs = 35
+
+[perception_profiles.vlm-openai-compatible]
+provider = "openai_compatible"
+base_url = "http://127.0.0.1:1234/v1"
+model = "qwen2.5-vl-7b-instruct"
+api_key_env = "OPENAI_API_KEY"
+timeout_secs = 30
+
+[perception_profiles."vlm-openai-gpt-4.1-mini"]
+provider = "openai"
+base_url = "https://api.openai.com/v1"
+model = "gpt-4.1-mini"
+api_key_env = "OPENAI_API_KEY"
+timeout_secs = 30
+
+[perception_profiles.vlm-openrouter-auto]
+provider = "openrouter"
+base_url = "https://openrouter.ai/api/v1"
+model = "google/gemini-2.5-flash"
+api_key_env = "OPENROUTER_API_KEY"
+timeout_secs = 30
+
+[reasoning_profiles.cloud-anthropic-claude]
+provider = "anthropic"
+base_url = "https://api.anthropic.com/v1"
+model = "claude-3-5-haiku-latest"
+api_key_env = "ANTHROPIC_API_KEY"
+dialect = "universal_grounded"
+supports_vision = true
+supports_json_mode = true
+temperature = 0.1
+max_tokens = 900
+timeout_secs = 25
+
+[reasoning_profiles.cloud-anthropic-haiku]
+provider = "anthropic"
+base_url = "https://api.anthropic.com/v1"
+model = "claude-3-5-haiku-latest"
+api_key_env = "ANTHROPIC_API_KEY"
+dialect = "universal_grounded"
+supports_vision = true
+supports_json_mode = true
+temperature = 0.1
+max_tokens = 900
+timeout_secs = 25
+
+[reasoning_profiles.cloud-anthropic-sonnet]
+provider = "anthropic"
+base_url = "https://api.anthropic.com/v1"
+model = "claude-sonnet-4-20250514"
+api_key_env = "ANTHROPIC_API_KEY"
+dialect = "universal_grounded"
+supports_vision = true
+supports_json_mode = true
+temperature = 0.1
+max_tokens = 1000
+timeout_secs = 30
+
+[reasoning_profiles.cloud-deepseek-v3]
+provider = "deepseek"
+base_url = "https://api.deepseek.com/v1"
+model = "deepseek-chat"
+api_key_env = "DEEPSEEK_API_KEY"
+dialect = "universal_grounded"
+supports_vision = false
+supports_json_mode = true
+temperature = 0.1
+max_tokens = 360
+timeout_secs = 14
+
+[reasoning_profiles.cloud-gemini-flash]
+provider = "gemini"
+base_url = "https://generativelanguage.googleapis.com/v1beta"
+model = "gemini-2.5-flash"
+api_key_env = "GEMINI_API_KEY"
+dialect = "universal_grounded"
+supports_vision = true
+supports_json_mode = true
+temperature = 0.1
+max_tokens = 950
+timeout_secs = 25
+
+[reasoning_profiles.cloud-gemini-flash-lite]
+provider = "gemini"
+base_url = "https://generativelanguage.googleapis.com/v1beta"
+model = "gemini-3.1-flash-lite"
+api_key_env = "GEMINI_API_KEY"
+dialect = "universal_grounded"
+supports_vision = true
+supports_json_mode = true
+temperature = 0.1
+max_tokens = 900
+timeout_secs = 22
+
+[reasoning_profiles.cloud-gemini-pro]
+provider = "gemini"
+base_url = "https://generativelanguage.googleapis.com/v1beta"
+model = "gemini-2.5-pro"
+api_key_env = "GEMINI_API_KEY"
+dialect = "universal_grounded"
+supports_vision = true
+supports_json_mode = true
+temperature = 0.1
+max_tokens = 1200
+timeout_secs = 35
+
+[reasoning_profiles.cloud-groq-llama]
+provider = "groq"
+base_url = "https://api.groq.com/openai/v1"
+model = "llama-3.3-70b-versatile"
+api_key_env = "GROQ_API_KEY"
+dialect = "universal_grounded"
+supports_vision = false
+supports_json_mode = true
+temperature = 0.1
+max_tokens = 900
+timeout_secs = 20
+
+[reasoning_profiles.cloud-openai-compatible]
+provider = "openai"
+base_url = "https://api.openai.com/v1"
+model = "gpt-4.1-mini"
+api_key_env = "OPENAI_API_KEY"
+dialect = "universal_grounded"
+supports_vision = true
+supports_json_mode = true
+temperature = 0.1
+max_tokens = 900
+timeout_secs = 25
+
+[reasoning_profiles."cloud-openai-gpt-4.1"]
+provider = "openai"
+base_url = "https://api.openai.com/v1"
+model = "gpt-4.1"
+api_key_env = "OPENAI_API_KEY"
+dialect = "universal_grounded"
+supports_vision = true
+supports_json_mode = true
+temperature = 0.1
+max_tokens = 360
+timeout_secs = 14
+
+[reasoning_profiles."cloud-openai-gpt-4.1-mini"]
+provider = "openai"
+base_url = "https://api.openai.com/v1"
+model = "gpt-4.1-mini"
+api_key_env = "OPENAI_API_KEY"
+dialect = "universal_grounded"
+supports_vision = true
+supports_json_mode = true
+temperature = 0.1
+max_tokens = 900
+timeout_secs = 25
+
+[reasoning_profiles.cloud-openrouter-auto]
+provider = "openrouter"
+base_url = "https://openrouter.ai/api/v1"
+model = "openrouter/auto"
+api_key_env = "OPENROUTER_API_KEY"
+dialect = "universal_grounded"
+supports_vision = true
+supports_json_mode = true
+temperature = 0.1
+max_tokens = 360
+timeout_secs = 14
+
+[reasoning_profiles.cloud-openrouter-reasoning]
+provider = "openrouter"
+base_url = "https://openrouter.ai/api/v1"
+model = "deepseek/deepseek-r1"
+api_key_env = "OPENROUTER_API_KEY"
+dialect = "universal_grounded"
+supports_vision = false
+supports_json_mode = false
+temperature = 0.15
+max_tokens = 1400
+timeout_secs = 40
+
+[reasoning_profiles.custom-finetuned-template]
+provider = "openai_compatible"
+base_url = "http://127.0.0.1:8081/v1"
+model = "custom-tft-model"
+dialect = "custom_template"
+supports_vision = false
+supports_json_mode = false
+temperature = 0.2
+max_tokens = 512
+timeout_secs = 25
+system_template = "You are a Challenger TFT tactician. Output valid JSON only."
+user_template = """
+STAGE={{stage}} HP={{hp}} GOLD={{gold}} LV={{level}}
+TOP_COMPS={{top_comps}}
+LEGAL_SLAMS={{legal_slams}}
+SHOP={{shop_tags}}
+FULL_CONTEXT={{grounded_json}}"""
+
+[reasoning_profiles.custom-provider]
+provider = "openai_compatible"
+base_url = "https://unqwen.qzz.io/v1"
+model = "qwen3.8-27b"
+api_key_env = "CUSTOM_PROVIDER_API_KEY"
+dialect = "universal_grounded"
+supports_vision = false
+supports_json_mode = true
+temperature = 0.1
+max_tokens = 768
+timeout_secs = 25
+
+[reasoning_profiles.deterministic-rule-only]
+provider = "rule_only"
+base_url = ""
+model = "synapse-deterministic-v2"
+dialect = "universal_grounded"
+supports_vision = false
+supports_json_mode = true
+temperature = 0.0
+max_tokens = 0
+timeout_secs = 1
+
+[reasoning_profiles.local-lm-studio]
+provider = "openai_compatible"
+base_url = "http://127.0.0.1:1234/v1"
+model = "local-model"
+dialect = "universal_grounded"
+supports_vision = false
+supports_json_mode = true
+temperature = 0.15
+max_tokens = 800
+timeout_secs = 30
+
+[reasoning_profiles.local-ollama-qwen3]
+provider = "ollama"
+base_url = "http://127.0.0.1:11434"
+model = "qwen3:4b"
+dialect = "universal_grounded"
+supports_vision = false
+supports_json_mode = true
+temperature = 0.15
+max_tokens = 800
+timeout_secs = 30
+
+[reasoning_profiles.local-openai-server]
+provider = "openai_compatible"
+base_url = "http://127.0.0.1:1234/v1"
+model = "local-model"
+dialect = "universal_grounded"
+supports_vision = false
+supports_json_mode = true
+temperature = 0.15
+max_tokens = 800
+timeout_secs = 30
+
+[reasoning_profiles."local-tft-qwen3-0.6b"]
+provider = "openai_compatible"
+base_url = "http://127.0.0.1:8080/v1"
+model = "tft-qwen3-0.6b-q8_0"
+dialect = "tft_qwen3_vi"
+supports_vision = false
+supports_json_mode = false
+temperature = 0.2
+max_tokens = 320
+timeout_secs = 20

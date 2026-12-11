@@ -1,0 +1,163 @@
+enabled = true
+dry_run = false
+macro_ini_path = "data/macro.ini"
+target_window_title = "TFT"
+target_window_exe = "TFTClient-Win64-Shipping.exe"
+require_window_focus = false
+reference_width = 1920
+reference_height = 1080
+action_delay_ms = 85
+delay_jitter_ms = 20
+step_timeout_ms = 4000
+run_timeout_secs = 20
+drag_duration_ms = 220
+buy_xp_key = "f"
+reroll_key = "d"
+sell_key = "e"
+deploy_key = "w"
+max_econ_key_presses = 1
+
+[board_grid]
+odd_row_offset_x = 63
+frame = "client_center"
+provenance = "measured-live-TFTClient-rls-19.1.0.6110175-4corner-drag-verified"
+
+[board_grid.top_left]
+x = 554
+y = 419
+
+[board_grid.top_right]
+x = 1271
+y = 419
+
+[board_grid.bottom_left]
+x = 509
+y = 650
+
+[board_grid.bottom_right]
+x = 1309
+y = 650
+
+[bench_grid]
+slots = 9
+frame = "client_center"
+provenance = "measured-live-TFTClient-1920x1080-healthbar-exact"
+
+[bench_grid.start]
+x = 404
+y = 770
+
+[bench_grid.end]
+x = 1376
+y = 770
+
+[item_grid]
+slots = 10
+frame = "client_left_center"
+provenance = "measured-live-TFTClient-1920x1080-exact"
+
+[item_grid.start]
+x = 28
+y = 283
+
+[item_grid.end]
+x = 28
+y = 769
+
+[anchors.augment_1]
+x = 530
+y = 540
+frame = "client_center"
+match_color = false
+provenance = "measured-live-TFTClient-rls-19.1.0.6110175-stage1-5-verified"
+
+[anchors.augment_2]
+x = 960
+y = 540
+frame = "client_center"
+match_color = false
+provenance = "measured-live-TFTClient-rls-19.1.0.6110175-stage1-5-verified"
+
+[anchors.augment_3]
+x = 1390
+y = 540
+frame = "client_center"
+match_color = false
+provenance = "measured-live-TFTClient-rls-19.1.0.6110175-stage1-5-verified"
+
+[anchors.augment_reroll_1]
+x = 530
+y = 874
+frame = "client_center"
+match_color = false
+provenance = "measured-live-TFTClient-rls-19.1.0.6110175-stage1-5-verified"
+
+[anchors.augment_reroll_2]
+x = 960
+y = 874
+frame = "client_center"
+match_color = false
+provenance = "measured-live-TFTClient-rls-19.1.0.6110175-stage1-5-verified"
+
+[anchors.augment_reroll_3]
+x = 1390
+y = 874
+frame = "client_center"
+match_color = false
+provenance = "measured-live-TFTClient-rls-19.1.0.6110175-stage1-5-verified"
+
+[anchors.buy_xp]
+x = 335
+y = 962
+frame = "client_bottom_center"
+match_color = false
+provenance = "measured-live-TFTClient-1920x1080-ref"
+
+[anchors.reroll]
+x = 335
+y = 1036
+frame = "client_bottom_center"
+match_color = false
+provenance = "measured-live-TFTClient-1920x1080-ref"
+
+[anchors.shop_1]
+x = 650
+y = 998
+frame = "client_bottom_center"
+match_color = false
+provenance = "measured-live-TFTClient-1920x1080-ref-verified-dividers"
+
+[anchors.shop_2]
+x = 851
+y = 998
+frame = "client_bottom_center"
+match_color = false
+provenance = "measured-live-TFTClient-1920x1080-ref-verified-dividers"
+
+[anchors.shop_3]
+x = 1053
+y = 998
+frame = "client_bottom_center"
+match_color = false
+provenance = "measured-live-TFTClient-1920x1080-ref-verified-dividers"
+
+[anchors.shop_4]
+x = 1255
+y = 998
+frame = "client_bottom_center"
+match_color = false
+provenance = "measured-live-TFTClient-1920x1080-ref-verified-dividers"
+
+[anchors.shop_5]
+x = 1457
+y = 998
+frame = "client_bottom_center"
+match_color = false
+provenance = "measured-live-TFTClient-1920x1080-ref-verified-dividers"
+
+[anchors.tocker_fight]
+x = 1572
+y = 991
+frame = "client_bottom_center"
+match_color = false
+provenance = "measured-live-TFTClient-rls-19.1.0.6110175-tocker-verified"
