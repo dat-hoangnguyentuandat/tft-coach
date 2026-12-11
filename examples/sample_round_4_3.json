@@ -1,0 +1,45 @@
+{
+  "stage": "4-3",
+  "hp": 57,
+  "gold": 44,
+  "level": 7,
+  "xp_current": 38,
+  "xp_needed": 60,
+  "max_team_size": 7,
+  "streak": "thắng 3",
+  "board": [
+    { "name": "Ekko", "stars": 2, "cost": 3, "items": ["Evenshroud", "Spirit Visage"] },
+    { "name": "Neeko", "stars": 1, "cost": 1, "items": [] },
+    { "name": "Evelynn", "stars": 3, "cost": 1, "items": [] },
+    { "name": "Gragas", "stars": 3, "cost": 2, "items": [] },
+    { "name": "Ezreal", "stars": 3, "cost": 1, "items": ["Red Buff"] },
+    { "name": "Viego", "stars": 1, "cost": 4, "items": [] }
+  ],
+  "bench": [
+    { "name": "K'Sante", "stars": 2, "cost": 3, "items": [] },
+    { "name": "Qiyana", "stars": 2, "cost": 2, "items": ["Edge of Night", "Hand Of Justice"] },
+    { "name": "Swain", "stars": 1, "cost": 3, "items": [] },
+    { "name": "Kennen", "stars": 1, "cost": 1, "items": [] }
+  ],
+  "shop": [
+    { "slot": 1, "name": "Braum", "cost": 3 },
+    { "slot": 2, "name": "Bard", "cost": 3 },
+    { "slot": 3, "name": "Renekton", "cost": 2 },
+    { "slot": 4, "name": "Seraphine", "cost": 2 },
+    { "slot": 5, "name": "Neeko", "cost": 1 }
+  ],
+  "components": [
+    "Tear of the Goddess",
+    "Recurve Bow",
+    "Giant's Belt",
+    "B.F. Sword"
+  ],
+  "completed_items": [],
+  "active_traits": [
+    "K/DA 3",
+    "Juggernaut 2",
+    "Renegade 1"
+  ],
+  "selected_augments": [],
+  "augment_choices": []
+}
